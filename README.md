@@ -1,54 +1,69 @@
 # anti-slop-kit
 
-Portable bundle of **27 curated anti-AI-slop UI/UX, design, motion, and engineering skills** plus **134 brand `DESIGN.md` design-system references** — ready for Antigravity (mobile, web, and desktop).
+Complete portable bundle of **all 10 anti-AI-slop, UI/UX design, component, motion, and agent-skill repositories**, plus **29 quick-load Antigravity skills** in `.agents/skills/` and **134 brand `DESIGN.md` references** in `design-md/`.
 
 ## Quick use in any Antigravity chat (including mobile)
 
-If you have the `anti-slop-kit` custom skill saved in your account, just say:
-> "Use `anti-slop-kit` to build a SaaS landing page inspired by `linear`."
-> "Use `anti-slop-kit` (`stripe` style) and run an `impeccable` anti-slop audit."
+With the `anti-slop-kit` custom skill saved in your account, just say:
+> "Use `anti-slop-kit` to build a SaaS landing page inspired by `linear.app`."
+> "Use `anti-slop-kit` (`stripe` style) with `shadcn` components and run an `impeccable` anti-slop audit."
+> "Use `open-design` or `hallmark` from `anti-slop-kit` for this prototype."
 
 Or attach this repository to any Antigravity project and reference it directly.
 
 ## One-command install
 
-Install globally for Antigravity Desktop / IDE / CLI:
+Install the 29 quick-load skills globally for Antigravity Desktop / IDE / CLI:
 ```bash
 ./install.sh
 ```
 
 Install into a specific project (plus an optional brand `DESIGN.md`):
 ```bash
-./install.sh /path/to/your-project linear
+./install.sh /path/to/your-project linear.app
 ```
 
-## Included skills (27)
+## Full upstream repos included (`repos/`)
 
-- **Design intelligence & systems** (`nextlevelbuilder/ui-ux-pro-max-skill`):
+All 10 upstream repositories are mirrored in full (without nested `.git` directories) under [`repos/`](./repos/):
+
+| Folder | Upstream Repository |
+| :--- | :--- |
+| `repos/ui-ux-pro-max-skill` | [`nextlevelbuilder/ui-ux-pro-max-skill`](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) |
+| `repos/awesome-design-md` | [`VoltAgent/awesome-design-md`](https://github.com/VoltAgent/awesome-design-md) |
+| `repos/taste-skill` | [`Leonxlnx/taste-skill`](https://github.com/Leonxlnx/taste-skill) (including full `assets/`) |
+| `repos/impeccable` | [`pbakaus/impeccable`](https://github.com/pbakaus/impeccable) |
+| `repos/anthropics-skills` | [`anthropics/skills`](https://github.com/anthropics/skills) |
+| `repos/shadcn-ui` | [`shadcn-ui/ui`](https://github.com/shadcn-ui/ui) |
+| `repos/emilkowalski-skills` | [`emilkowalski/skills`](https://github.com/emilkowalski/skills) |
+| `repos/hallmark` | [`Nutlope/hallmark`](https://github.com/Nutlope/hallmark) |
+| `repos/open-design` | [`nexu-io/open-design`](https://github.com/nexu-io/open-design) |
+| `repos/addyosmani-agent-skills` | [`addyosmani/agent-skills`](https://github.com/addyosmani/agent-skills) |
+
+## Quick-load Antigravity skills (`.agents/skills/`, 29 skills)
+
+- **Design intelligence & systems** (`ui-ux-pro-max-skill`):
   `ui-ux-pro-max`, `design-system`, `ui-styling`, `brand`, `design`
-- **Art direction & copy** (`Leonxlnx/taste-skill`):
-  `taste-skill`, `taste-copywriting` *(note: `taste-skill/assets` 112 MB image pack is omitted to keep clones fast; fetch directly from `Leonxlnx/taste-skill` if needed)*
-- **Critique & anti-slop detector** (`pbakaus/impeccable`):
+- **Art direction & copy** (`taste-skill`, including `assets/`):
+  `taste-skill`, `taste-copywriting`
+- **Critique & anti-slop detector** (`impeccable`):
   `impeccable`
 - **Frontend & visual craft** (`anthropics/skills`):
   `frontend-design`, `theme-factory`, `canvas-design`
-- **Anti-AI-slop brand design** (`Nutlope/hallmark`):
+- **Components** (`shadcn-ui/ui`):
+  `shadcn`, `migrate-radix-to-base`
+- **Anti-AI-slop brand design** (`hallmark`):
   `hallmark`
 - **Motion & micro-interactions** (`emilkowalski/skills`):
   `emil-design-eng`, `animate`, `animation-performance`, `choreograph`, `fix-layout-shift`, `gestures`, `improve-animations`, `review-animations`, `apple-design`, `break-ui`, `learn-taste`
 - **Engineering quality** (`addyosmani/agent-skills`):
   `frontend-ui-engineering`, `accessibility-engineering`, `performance-optimization`, `code-review-and-quality`
 
-## Brand `DESIGN.md` references (134)
+## Brand `DESIGN.md` references (`design-md/`, 134 brands)
 
-Located in [`design-md/`](./design-md/), sourced from [`VoltAgent/awesome-design-md`](https://github.com/VoltAgent/awesome-design-md). Popular picks:
-`airbnb`, `anthropic`, `apple`, `arc`, `claude`, `cursor`, `figma`, `framer`, `github`, `notion`, `openai`, `raycast`, `resend`, `shopify`, `slack`, `spotify`, `stripe`, `supabase`, `vercel`.
-
-## Paired on-demand repos
-
-- [`shadcn-ui/ui`](https://github.com/shadcn-ui/ui) — install components per project via `npx shadcn@latest add ...`
-- [`nexu-io/open-design`](https://github.com/nexu-io/open-design) — clone separately when running the local-first design workspace
+Copied from `VoltAgent/awesome-design-md`. Popular picks:
+`airbnb`, `anthropic`, `apple`, `arc`, `claude`, `cursor`, `figma`, `framer`, `github`, `linear.app`, `notion`, `openai`, `raycast`, `resend`, `shopify`, `slack`, `spotify`, `stripe`, `supabase`, `vercel`.
 
 ## Credits
 
-All skills and `DESIGN.md` files belong to their respective open-source authors and licenses in the upstream repositories listed above.
+All repositories, skills, components, and `DESIGN.md` files belong to their respective open-source authors and licenses inside each mirrored directory in `repos/`.
